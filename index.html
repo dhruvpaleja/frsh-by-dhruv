@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>frsh: 6 Löwen ads (concept by Dhruv Paleja)</title>
+<meta property="og:title" content="frsh was on Die Höhle der Löwen. None of its 12 live ads say so.">
+<meta property="og:image" content="after.png">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#6e69ae;--pd:#4b4688;--lav:#f8f7ff;--ink:#2e2a39;--gold:#d9b45a}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.55 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:#fff}
+.top{font:12px/1 ui-monospace,monospace;color:#6b7075;text-align:center;padding:10px;border-bottom:1px solid #eceef0}
+.hero{max-width:1180px;margin:0 auto;padding:46px 24px 10px;text-align:center}
+.hero img.logo{height:34px}
+h1{font-weight:700;font-size:clamp(30px,4.3vw,56px);line-height:1.18;letter-spacing:-.025em;max-width:1000px;margin:16px auto 0}
+h1 em{font-style:normal;background:var(--p);color:#fff;padding:0 12px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sub{font-size:18px;color:#555066;max-width:760px;margin:16px auto 0}
+.ba{max-width:1180px;margin:34px auto 0;padding:0 24px;display:grid;grid-template-columns:1fr 1.5fr;gap:18px}
+.today{background:#f3f3f5;border-radius:20px;padding:24px}
+.tag{display:inline-block;font:700 11px ui-monospace,monospace;padding:6px 10px;border-radius:99px;background:var(--ink);color:#fff;margin-bottom:14px}
+.tag.n{background:var(--p)}
+.stat{display:flex;align-items:baseline;gap:12px;margin:10px 0;border-bottom:1px solid #e3e3ea;padding-bottom:10px}
+.stat b{font-size:34px;font-weight:700;min-width:70px;white-space:nowrap}.stat span{font-size:14px;color:#444}
+.stat.red b{color:#b3261e}
+.today p.s{font-size:12px;color:#777;margin-top:10px}
+.newbox{background:var(--lav);border-radius:20px;padding:24px}
+.angles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.angles div{background:#fff;border-radius:14px;padding:12px 14px;font-size:14px}.angles b{color:var(--p);font-weight:700;display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+section{max-width:1180px;margin:0 auto;padding:60px 24px 0}
+h2{font-weight:700;font-size:30px;letter-spacing:-.01em;margin-bottom:6px}
+.lead{color:#555;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.cell .meta{margin-top:12px}.cell .meta b{display:block;color:var(--p);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.cell .meta h3{font-size:18px;font-weight:700;margin:2px 0 6px}
+.cell .meta p{font-size:14px;color:#555066}
+.script{margin-top:10px;background:#f6f6fa;border-radius:12px;padding:12px 14px;font-size:13px;color:#333}
+.script i{font-style:normal;color:var(--p);font-weight:700}
+.ad{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(46,42,57,.25);border:6px solid #111}
+.ad .ui{position:absolute;left:12px;right:12px;top:14px;display:flex;align-items:center;gap:8px;z-index:9;color:#fff;font-size:11px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.ad .ui .av{width:24px;height:24px;border-radius:50%;background:var(--p) url(img/frshpurple.svg) center/70% no-repeat;filter:none}
+.ad .prog{position:absolute;top:6px;left:12px;right:12px;height:3px;background:rgba(255,255,255,.35);border-radius:3px;z-index:9;overflow:hidden}
+.ad .prog i{display:block;height:100%;background:#fff;animation:prog 8s linear infinite}
+@keyframes prog{from{width:0}to{width:100%}}
+.ad .cta{position:absolute;left:12px;right:12px;bottom:14px;z-index:9;background:#fff;color:var(--ink);border-radius:10px;padding:10px 12px;font-size:12px;font-weight:700;display:flex;justify-content:space-between}
+.ad .cta span{color:var(--p)}
+.L{position:absolute;inset:0}
+.cap{position:absolute;left:16px;right:16px;z-index:5;font-weight:700;color:#fff;line-height:1.12;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.pill{display:inline-block;background:#fff;color:var(--ink);border-radius:8px;padding:3px 8px;font-weight:700;text-shadow:none}
+.dark,.ad .ui.dark{color:var(--ink);text-shadow:none}
+.a1{animation:in1 8s infinite}.a2{animation:in2 8s infinite}.a3{animation:in3 8s infinite}.a4{animation:in4 8s infinite}
+@keyframes in1{0%{opacity:0;transform:translateY(14px)}6%,40%{opacity:1;transform:none}46%,100%{opacity:0;transform:translateY(-10px)}}
+@keyframes in2{0%,42%{opacity:0;transform:translateY(14px)}50%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes in3{0%,20%{opacity:0;transform:scale(.9)}28%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes in4{0%,58%{opacity:0;transform:translateY(14px)}66%,94%{opacity:1;transform:none}100%{opacity:0}}
+.kb{animation:kb 8s ease-in-out infinite alternate}@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16)}}
+.float{animation:fl 4s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-10px) rotate(-2deg)}}
+.spin{animation:sp 8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.me{max-width:1180px;margin:70px auto 0;padding:0 24px}
+.mebox{background:var(--ink);color:#fff;border-radius:22px;padding:30px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.mebox a{color:#c9c5f5;font-weight:700}
+footer{max-width:1180px;margin:50px auto 0;padding:22px 24px 40px;border-top:1px solid #eceef0;font-size:12px;color:#6b7075}
+@media(max-width:900px){.ba{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.angles{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">Unsolicited concept for frsh · made by Dhruv Paleja</div>
+
+<div class="hero">
+ <img class="logo" src="img/frshpurple.svg" alt="frsh">
+ <h1>frsh was on Die Höhle der Löwen. <em>None of your 12 live ads say so.</em></h1>
+ <p class="sub">Your homepage already leads with the show, but every Meta ad still runs the pre-show message. Here are six ads that turn the episode into sales, built from your own claims and product shots.</p>
+</div>
+
+<div class="ba">
+ <div class="today">
+  <span class="tag">TODAY · Meta Ad Library, CH, 5 Dec 2026</span>
+  <div class="stat red"><b>0 / 12</b><span>live frsh ads that mention the Löwen</span></div>
+  <div class="stat"><b>7 / 12</b><span>open with the same line, "Weisse Zähne, strahlendes Lächeln!"</span></div>
+  <div class="stat"><b>20 Jun</b><span>the newest ad started running (2026)</span></div>
+  <p class="s">Counted from the active ads Meta shows for the "Frsh" page in Switzerland.</p>
+ </div>
+ <div class="newbox">
+  <span class="tag n">NEW · 6 ads to test this week</span>
+  <div class="angles">
+   <div><b>01 · TV</b>"Bekannt aus der Höhle der Löwen"</div>
+   <div><b>02 · Founder</b>Fabian's dental-training story</div>
+   <div><b>03 · Myth</b>"Ohne Fluorid = ohne Schutz?"</div>
+   <div><b>04 · Pain</b>Sensitive teeth, the duo</div>
+   <div><b>05 · Offer</b>Trial set, serum as a gift</div>
+   <div><b>06 · Abo</b>15% off, free shipping</div>
+  </div>
+ </div>
+</div>
+
+<section>
+ <h2>The six ads</h2>
+ <p class="lead">Each one loops like a Reel (8 seconds), in German for the Swiss feed. Every claim on screen is one frsh already makes on its site or in its ads.</p>
+ <div class="grid">
+
+  <div class="cell">
+   <div class="ad">
+    <div class="prog"><i></i></div><div class="ui"><span class="av"></span>frsh · Gesponsert</div>
+    <div class="L kb" style="background:url(img/hdl-abend-hero-mobile-full.jpg) center/cover"></div>
+    <div class="L" style="background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,0) 45%,rgba(0,0,0,.35))"></div>
+    <img class="a1 spin" src="img/hdl-sticker-bekannt-aus-der.png" alt="" style="position:absolute;width:46%;left:27%;top:13%;z-index:5;animation:in1 8s infinite">
+    <div class="cap a2" style="top:13%;font-size:25px;text-align:center">Du hast uns in der<br>Höhle der Löwen gesehen?</div>
+    <div class="cap a4" style="top:31%;font-size:15px;text-align:center;font-weight:600">Jetzt beide Zahnpasten testen.</div>
+    <div class="cta">HAP Trial Set · CHF 20 <span>Jetzt testen</span></div>
+   </div>
+   <div class="meta"><b>01 · TV</b><h3>Catch the people who googled you</h3><p>Uses your own stage shot and sticker. Run it to everyone who watched 3+ and to site visitors since the episode.</p>
+    <div class="script"><i>0–3s</i> Sticker spins in over the stage. <i>3–6s</i> "Du hast uns in der Höhle der Löwen gesehen?" <i>6–8s</i> Trial set, CHF 20.</div></div>
+  </div>
+
+  <div class="cell">
+   <div class="ad" style="background:var(--lav)">
+    <div class="prog"><i></i></div><div class="ui dark"><span class="av"></span>frsh · Gesponsert</div>
+    <div class="cap a1 dark" style="top:15%;font-size:24px">«Ich arbeite seit<br>Jahren in der<br>Zahnmedizin.»</div>
+    <div class="cap a2 dark" style="top:15%;font-size:21px">Dann lernte ich an einer Schulung <span style="color:var(--p)">Hydroxylapatit</span> kennen.</div>
+    <img class="float" src="img/strong.png" alt="" style="position:absolute;left:25%;width:50%;top:42%;z-index:4">
+    <div class="cap a4 dark" style="top:82%;font-size:12px;font-weight:600;text-align:center;bottom:auto">Fabian Frei, Gründer von frsh, St. Gallen</div>
+    <div class="cta">HAP Strong Zahnpasta <span>Mehr erfahren</span></div>
+   </div>
+   <div class="meta"><b>02 · Founder</b><h3>Fabian to camera, 8 seconds</h3><p>Viewers just met you on TV; a founder clip converts that trust.</p>
+    <div class="script"><i>0–3s</i> Selfie: "Ich arbeite seit Jahren in der Zahnmedizin." <i>3–6s</i> "An einer Schulung habe ich Hydroxylapatit entdeckt." <i>6–8s</i> Tube to camera.</div></div>
+  </div>
+
+  <div class="cell">
+   <div class="ad" style="background:var(--ink)">
+    <div class="prog"><i></i></div><div class="ui"><span class="av"></span>frsh · Gesponsert</div>
+    <div class="cap a1" style="top:16%;font-size:28px">Ohne Fluorid =<br>ohne Kariesschutz?</div>
+    <div class="cap a1" style="top:36%;font-size:60px;color:#ff8f87">✕</div>
+    <div class="cap a2" style="top:15%;font-size:21px">Hydroxylapatit (HAP) ist <span style="color:#c9c5f5">genauso wirksam gegen Karies</span> wie Fluorid.</div>
+    <div class="cap a2" style="top:34%;font-size:13px;font-weight:500;opacity:.9">Ein natürliches Mineral, das auch in deinen Zähnen vorkommt.</div>
+    <img class="a3" src="img/refresh.png" alt="" style="position:absolute;left:18%;width:64%;top:44%;z-index:4">
+    <div class="cta">HAP Refresh · CHF 10 <span>Jetzt kaufen</span></div>
+   </div>
+   <div class="meta"><b>03 · Myth</b><h3>Answer the first objection</h3><p>The line on your own HAP info card, turned into a myth-buster. Cheap to make, good for cold audiences.</p>
+    <div class="script"><i>0–3s</i> "Fluoridfrei? Und was ist mit Karies?" <i>3–8s</i> The HAP answer and the tube.</div></div>
+  </div>
+
+  <div class="cell">
+   <div class="ad">
+    <div class="prog"><i></i></div><div class="ui"><span class="av"></span>frsh · Gesponsert</div>
+    <div class="L" style="background:linear-gradient(160deg,#5a55a0,#2e2a39 70%)"></div>
+    <div class="cap a1" style="top:18%;font-size:30px">Kaltes Wasser<br>tut weh? 😣</div>
+    <div class="cap a2" style="top:16%;font-size:22px">Das frsh-Duo:<br><span class="pill">Zahnpasta + HAP Protect⁺ Serum</span></div>
+    <div class="cap a2" style="top:36%;font-size:14px;font-weight:500">Fluoridfrei. Für schmerzempfindliche Zähne.</div>
+    <img class="a4" src="img/routine.png" alt="" style="position:absolute;left:14%;width:72%;top:46%;z-index:5">
+    <div class="cta">HAP Strong Routine · CHF 25 <span>Jetzt kaufen</span></div>
+   </div>
+   <div class="meta"><b>04 · Pain</b><h3>Your best ad, sharper hook</h3><p>"Schmerzempfindliche Zähne" already runs in 3 ads; this opens on the moment it hurts.</p>
+    <div class="script"><i>0–2s</i> Creator winces at an ice-cold glass. <i>2–8s</i> Brushes with the duo: "Seitdem putze ich mit dem Duo."</div></div>
+  </div>
+
+  <div class="cell">
+   <div class="ad" style="background:var(--p)">
+    <div class="prog"><i></i></div><div class="ui"><span class="av" style="background-color:#fff"></span>frsh · Gesponsert</div>
+    <div class="cap a1" style="top:15%;font-size:26px">Refresh oder Strong?</div>
+    <div class="cap a2" style="top:15%;font-size:26px">Teste beide.<br><span class="pill">Das Serum gibt's gratis dazu.</span></div>
+    <img class="float" src="img/trial.png" alt="" style="position:absolute;left:8%;width:84%;top:34%;z-index:4;border-radius:18px">
+    <div class="cta">HAP Trial Set · CHF 20 <span>Jetzt testen</span></div>
+   </div>
+   <div class="meta"><b>05 · Offer</b><h3>Your homepage offer, as an ad</h3><p>"Try both toothpastes, get the serum as a gift" sits on your hero but in none of your ads.</p>
+    <div class="script"><i>0–3s</i> Two tubes, "Refresh oder Strong?" <i>3–8s</i> "Teste beide, Serum gratis."</div></div>
+  </div>
+
+  <div class="cell">
+   <div class="ad" style="background:#fff">
+    <div class="prog"><i></i></div><div class="ui dark"><span class="av"></span>frsh · Gesponsert</div>
+    <div class="cap a1 dark" style="top:15%;font-size:24px">Nie mehr vergessen,<br>Zahnpasta zu kaufen.</div>
+    <div class="cap a2 dark" style="top:15%;font-size:24px"><span style="color:var(--p)">15% günstiger</span><br>im Abo. Gratis Versand.</div>
+    <img class="float" src="img/routine.png" alt="" style="position:absolute;left:12%;width:76%;top:38%;z-index:4">
+    <div class="cta">HAP Abo <span>Jetzt abonnieren</span></div>
+   </div>
+   <div class="meta"><b>06 · Abo</b><h3>Turn TV buyers into subscribers</h3><p>Retarget first-time buyers with your 15%-off subscription so one episode keeps paying.</p>
+    <div class="script"><i>0–3s</i> Empty tube squeezed flat. <i>3–8s</i> Box at the door: "15% günstiger, gratis Versand."</div></div>
+  </div>
+
+ </div>
+</section>
+
+<div class="me"><div class="mebox"><div><b style="font-size:18px">Dhruv Paleja</b><br>Meta and Google ads, UGC and short-form video. Remote, can start now. I can shoot or source the creators, cut the edits and run the tests, so you keep your evenings.</div><a href="https://dhruvpaleja.vercel.app">dhruvpaleja.vercel.app →</a></div></div>
+<footer>Unsolicited redesign concept by Dhruv Paleja, not affiliated with frsh. Product photos, prices, offers and claims are from feelfrsh.com and frsh's public Meta ads; ad counts are from the Meta Ad Library (5 Dec 2026); founder story from Startupticker (4 Dec 2026). The German copy is a draft for a native speaker's review. These are concept mock-ups, not live ads.</footer>
+</body>
+</html>
